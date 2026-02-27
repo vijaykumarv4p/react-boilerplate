@@ -1,0 +1,9 @@
+.sidebar-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+section.sidebar-left {
+  padding: 32px 47px;
+}

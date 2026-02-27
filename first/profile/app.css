@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0px;
+}
+.layout.app-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 296px;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 0 auto;
+  max-width: 1440px;
+  min-height: 100vh;
+}

@@ -1,0 +1,102 @@
+.sidebar-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 178px;
+}
+section.sidebar-left {
+  padding: 32px 47px;
+}
+
+.top-section {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 148px;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+}
+.logo img {
+  width: 100%;
+  height: auto;
+}
+.nav-links,
+.bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.nav-links a,
+.bottom-section a {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.nav-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+li.action-link.active a {
+  color: #702dff;
+}
+li a:hover {
+  color: #702dff;
+}
+.member img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.team-members {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.team-members .member-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.member {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 4px;
+}
+p.role {
+  font-size: 8px;
+  font-weight: 400;
+}
+p.name {
+  font-size: 14px;
+  font-weight: 500;
+}
+.bottom-section h3 {
+  padding: 8px 0px;
+}
+span.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.action-link {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.action-link .logout a {
+  color: #f13e3e;
+}

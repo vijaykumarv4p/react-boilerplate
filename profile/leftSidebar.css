@@ -1,7 +1,8 @@
 .sidebar-wrapper {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between; */
+  gap: 178px;
 }
 .sidebar-left {
   padding: 32px 47px;
@@ -12,6 +13,8 @@
   flex-direction: column;
   gap: 48px;
   width: 148px;
+  min-height: 0;
+  flex: 1;
 }
 .logo {
   display: flex;
@@ -60,12 +63,17 @@ li a:hover {
   display: flex;
   gap: 10px;
   flex-direction: column;
+  min-height: 0;
+  flex: 1;
 }
 
 .team-members .member-detail {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-height: 0;
+  overflow-x: auto;
+  flex: 1;
 }
 .member {
   display: flex;

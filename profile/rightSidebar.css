@@ -74,16 +74,17 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  flex: 1;
+  min-height: 0;
 }
 .mentor-list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 8px;
   padding: 16px 12px;
-  /* max-height: 250px; */
-  /* max-height: 300px; */
-  max-height: 120px;
   overflow-y: auto;
+  min-height: 0;
+  flex: 1;
 }
 /* .mentor {
   display: flex;

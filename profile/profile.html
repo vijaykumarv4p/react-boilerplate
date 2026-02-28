@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./app.css">
     <link rel="stylesheet" href="./rightSidebar.css">
     <link rel="stylesheet" href="./leftSidebar.css">
+    <link rel="stylesheet" href="./main.css">
 </head>
 
 <body>
@@ -107,14 +108,194 @@
             </div>
         </aside>
         <main class="container bg-white cbr-20">
-            <section class="content">
-                <div class="content-wrapper">
-                    main content
-                </div>
-            </section>
+            <div class="main-wrapper container">
+                <header class="header">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                        <button><img src="./images/svg/search-normal.svg" alt="Search"></button>
+                    </div>
+                    <span><img src="./images/svg/filter.svg" alt="filter"></span>
+                </header>
+                <section class="banner-section">
+                    <div class="banner-content">
+                        <p>Online Course</p>
+                        <h2>Sharpen Your Skills With
+                            Professional Online Courses</h2>
+                        <button class="banner-btn">Join Now <span class="play">
+                                <img src="./images/svg/play.svg" alt="Play">
+                            </span></button>
+                    </div>
+                </section>
+                <section class="recent-states">
+                    <div class="state-card">
+                        <button> <img src="./images/svg/direct-inbox.svg" alt="Dashboard">
+                        </button>
+                        <div class="states">
+                            <p>2/3 Watched</p>
+                            <h3>React and React native </h3>
+                        </div>
+                        <div class="dots-container">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="state-card">
+                        <button> <img src="./images/svg/notification.svg" alt="Dashboard">
+                        </button>
+                        <div class="states">
+                            <p>12/23 Watched</p>
+                            <h3>Agile SDLC </h3>
+                        </div>
+                        <div class="dots-container">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="state-card">
+                        <button> <img src="./images/svg/direct-normal.svg" alt="Dashboard">
+                        </button>
+                        <div class="states">
+                            <p>09/10 Watched</p>
+                            <h3>Angular and Ionic native </h3>
+                        </div>
+                        <div class="dots-container">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </section>
+                <section class="ongoing-course">
+                    <header class="course-header">
+                        <h2>Continue Watching</h2>
+                        <div class="change-action">
+                            <img class="arrow" src="./images/svg/left-arrow.svg" alt="left">
+                            <img class="arrow" src="./images/svg/right-arrow.svg" alt="right">
+                        </div>
+                    </header>
+                    <div class="watch-list">
+                        <div class="watch-card">
+                            <div class="video-thumbnail">
+                                <img class="thumbnail" src="./images/video.png" alt="Course Image">
+                                <img class="play-icon" src="./images/svg/heart.svg" alt="Play">
+                            </div>
+                            <div class="status">
+                                <button class="secondary-btn btn-pending">Pending</button>
+                            </div>
+                            <h3>Beginner’s Guide to becoming a
+                                professional frontend developer</h3>
+                            <progress id="file" value="52" max="100"> 32% </progress>
+
+                            <div class=" member user-info">
+                                <img src="./images/user.png" alt="Mentor Avatar">
+                                <div>
+                                    <p class="name">Prashant Kumar singh</p>
+                                    <p class="role">Software Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="watch-card">
+                            <div class="video-thumbnail">
+                                <img class="thumbnail" src="./images/video.png" alt="Course Image">
+                                <img class="play-icon" src="./images/svg/heart.svg" alt="Play">
+                            </div>
+                            <div class="status">
+                                <button class="secondary-btn btn-pending">Pending</button>
+                            </div>
+                            <h3>Beginner’s Guide to becoming a
+                                professional frontend developer</h3>
+                            <progress id="file" value="72" max="100"> 32% </progress>
+
+                            <div class=" member user-info">
+                                <img src="./images/user.png" alt="Mentor Avatar">
+                                <div>
+                                    <p class="name">Prashant Kumar singh</p>
+                                    <p class="role">Software Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="watch-card">
+                            <div class="video-thumbnail">
+                                <img class="thumbnail" src="./images/video.png" alt="Course Image">
+                                <img class="play-icon" src="./images/svg/heart.svg" alt="Play">
+                            </div>
+                            <div class="status">
+                                <button class="secondary-btn btn-pending">Pending</button>
+                            </div>
+                            <h3>Beginner’s Guide to becoming a
+                                professional frontend developer</h3>
+                            <progress id="file" value="32" max="100"> 32% </progress>
+
+                            <div class=" member user-info">
+                                <img src="./images/user.png" alt="Mentor Avatar">
+                                <div>
+                                    <p class="name">Prashant Kumar singh</p>
+                                    <p class="role">Software Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="mentor-list-section">
+                    <header class="course-header">
+                        <h2>Your Mentors</h2>
+                        <a href="#" class="link-btn">View All</a>
+                    </header>
+                    <table class="mentor-table">
+                        <thead>
+                            <tr>
+                                <th>instructor name & date</th>
+                                <th>COURSE TYPE</th>
+                                <th>COURSE TITLE</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="mentor instructor">
+                                        <img src="./images/user.png" alt="Instructor Avatar">
+                                        <div>
+                                            <p class="name">Vijay Kumar </p>
+                                            <p class="date">12 Jan 2024</p>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td> <button class="secondary-btn btn-pending">frontend</button></td>
+                                <td>
+                                    <p>Understanding Concept of React</p>
+                                </td>
+                                <td><button class="primary-btn">show Details</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="mentor instructor">
+                                        <img src="./images/user.png" alt="Instructor Avatar">
+                                        <div>
+                                            <p class="name">Vijay Kumar </p>
+                                            <p class="date">12 Jan 2024</p>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td> <button class="secondary-btn btn-pending">frontend</button></td>
+                                <td>
+                                    <p>Understanding Concept of React</p>
+                                </td>
+                                <td><button class="primary-btn">show Details</button></td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </section>
+            </div>
         </main>
         <aside class="sidebar-right bg-white cbr-20">
             <div class="sidebar-wrapper right h-100">
+
                 <div class="top-heading">
                     <h2>Your Profile</h2>
                     <div class="dots-container">
@@ -199,7 +380,7 @@
                     </div>
 
                     <div class="view-all">
-                        <button class="secoundary-btn">View All</button>
+                        <button class="secondary-btn">View All</button>
                     </div>
                 </div>
             </div>

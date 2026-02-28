@@ -64,6 +64,8 @@ ul {
   cursor: pointer;
 } */
 .primary-btn {
+  text-transform: capitalize;
+
   background: #702dff;
   padding: 4px 8px;
   border-radius: 8px;
@@ -73,7 +75,9 @@ ul {
   font-weight: 500;
 }
 
-.secoundary-btn {
+.secondary-btn {
+  text-transform: capitalize;
+
   background: #702dff33;
   padding: 4px 8px;
   border-radius: 8px;
@@ -85,4 +89,7 @@ ul {
 
 .layout.app-layout > * {
   min-height: 0;
+}
+th {
+  text-transform: capitalize;
 }

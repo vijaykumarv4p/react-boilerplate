@@ -17,12 +17,16 @@
 .smart-dashboard-page {
   min-height: 100vh;
   padding: 20px;
-  background: radial-gradient(circle at 15% 15%, #3b3b3b 0%, #1f2023 45%, #17181a 100%);
+  background: radial-gradient(
+    circle at 15% 15%,
+    #3b3b3b 0%,
+    #1f2023 45%,
+    #17181a 100%
+  );
   font-family: "Manrope", sans-serif;
 }
 
 .smart-dashboard {
-  width: min(1260px, 100%);
   margin: 0 auto;
   background: var(--dash-panel);
   border-radius: 20px;

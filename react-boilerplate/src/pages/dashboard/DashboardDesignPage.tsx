@@ -9,7 +9,7 @@ import "@/styles/dashboard.css";
 
 export function DashboardDesignPage() {
   return (
-    <div className="smart-dashboard-page">
+    <div className="smart-dashboard-page-1">
       <div className="smart-dashboard">
         <DashboardSidebar />
 
